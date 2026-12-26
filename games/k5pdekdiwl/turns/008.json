@@ -1,0 +1,38 @@
+{
+  "v": 4,
+  "game": "k5pdekdiwl",
+  "mode": "auto",
+  "n": 8,
+  "prev": "d6fc47a507a5578fab2df10a17e279a2085e09dc08b81a976c2f59d0d0a5cdf7",
+  "author": {
+    "kind": "auto",
+    "name": "Auto",
+    "id": "auto"
+  },
+  "box": null,
+  "fill": {
+    "tissue": "shatter",
+    "rule": "drift",
+    "grain": 2,
+    "roll": 50
+  },
+  "line": {
+    "habit": "stair",
+    "reach": 107,
+    "points": [
+      [223, 164],
+      [192, 150],
+      [160, 138],
+      [128, 126],
+      [96, 115],
+      [63, 105],
+      [30, 97],
+      [0, 89]
+    ]
+  },
+  "texture": null,
+  "at": "2026-12-26T15:41:02.455Z",
+  "call": "edge",
+  "answered": true,
+  "hash": "e8ce73f1d796f09496699294ba2e61d4ab4678a5a14729457cdb1f25adad259d"
+}
