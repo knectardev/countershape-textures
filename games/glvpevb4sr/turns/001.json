@@ -1,0 +1,50 @@
+{
+  "v": 4,
+  "game": "glvpevb4sr",
+  "mode": "duo",
+  "n": 1,
+  "prev": "",
+  "author": {
+    "kind": "player",
+    "name": "Cc",
+    "id": "231d410b69",
+    "key": "BGPeBTyxFYU7qHUFNKBGVUXrb1sdVjzxQU14ITQnqKM-ErSM8BDQMdNGxABHGGJWsQ9Pu00Vm-Yy9xLMI650FN4"
+  },
+  "box": "candy",
+  "fill": {
+    "tissue": "maze",
+    "rule": "neighbors",
+    "grain": 4,
+    "roll": 82
+  },
+  "line": {
+    "habit": "tendril",
+    "reach": 95,
+    "points": [
+      [305, 640],
+      [322, 613],
+      [347, 592],
+      [371, 571],
+      [395, 549],
+      [419, 527],
+      [444, 506],
+      [469, 486],
+      [494, 466],
+      [520, 446],
+      [546, 427],
+      [572, 408],
+      [597, 388],
+      [623, 368],
+      [648, 347],
+      [672, 326],
+      [695, 303],
+      [715, 278]
+    ]
+  },
+  "texture": null,
+  "at": "2026-12-26T15:47:11.949Z",
+  "sig": "FYu0S8ZCr9ICwljypLa4F4JJqkqNQgA4Wim53AApTMJVGHyCMXPNpmg2GDFxeNQ3rnoMKO2gzQ5d45SBEDf58w",
+  "call": null,
+  "answered": true,
+  "hash": "5c5b0a445e61a01bbb9224749b573495207de08525a4c8cc7c321ef966547dee"
+}
