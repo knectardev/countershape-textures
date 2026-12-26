@@ -1,0 +1,40 @@
+{
+  "v": 4,
+  "game": "yglroozgvp",
+  "mode": "auto",
+  "n": 8,
+  "prev": "3780c325b51d41495124e5f8a07ff20844fc8e44663f2dec92bf63630a8534a6",
+  "author": {
+    "kind": "auto",
+    "name": "Auto",
+    "id": "auto"
+  },
+  "box": null,
+  "fill": {
+    "tissue": "contour",
+    "rule": "drift",
+    "grain": 5,
+    "roll": 64
+  },
+  "line": {
+    "habit": "crag",
+    "reach": 101,
+    "points": [
+      [280, 52],
+      [250, 70],
+      [220, 89],
+      [190, 107],
+      [160, 126],
+      [130, 144],
+      [100, 163],
+      [70, 181],
+      [40, 200],
+      [10, 218]
+    ]
+  },
+  "texture": null,
+  "at": "2026-12-26T15:59:22.026Z",
+  "call": "straight",
+  "answered": true,
+  "hash": "ffb9fcb5258cb8a1ad5ffb659ab36c7717099ce2cfe71b476acff0644261fdd5"
+}
