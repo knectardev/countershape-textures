@@ -1,0 +1,42 @@
+{
+  "v": 4,
+  "game": "yfi3igjsiz",
+  "mode": "auto",
+  "n": 4,
+  "prev": "a2c41690685ee4131ce4711260ae5cd71d75fba0f0ba3b4979c8f7ec652fbbd6",
+  "author": {
+    "kind": "auto",
+    "name": "Auto",
+    "id": "auto"
+  },
+  "box": null,
+  "fill": {
+    "tissue": "weave",
+    "rule": "neighbors",
+    "grain": 2,
+    "roll": 45
+  },
+  "line": {
+    "habit": "lattice",
+    "reach": 74,
+    "points": [
+      [576, 740],
+      [574, 774],
+      [551, 799],
+      [518, 793],
+      [492, 771],
+      [460, 759],
+      [427, 753],
+      [404, 728],
+      [374, 711],
+      [344, 696],
+      [326, 668],
+      [299, 647]
+    ]
+  },
+  "texture": null,
+  "at": "2026-12-26T22:42:09.778Z",
+  "call": "hug",
+  "answered": true,
+  "hash": "f509ab4aa61fdfa033afbdb17e4f03b1fbfc0a87c17f98cce3c417364e385571"
+}
