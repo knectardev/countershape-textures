@@ -291,7 +291,7 @@ function drawDraft() {
     over += `<path class="spine" d="${d}" stroke="#fff" stroke-width="7"/><path class="spine" d="${d}" stroke="var(--pen)" stroke-width="3"/><circle cx="${turn.line.points[0][0]}" cy="${turn.line.points[0][1]}" r="8" fill="var(--pen)" stroke="#fff" stroke-width="2.5"/>`;
   }
   $('overlay').innerHTML = over;
-  $('hint').textContent = problem || (turn.line ? '' : body ? 'Drag from the drawing into open paper' : 'Press and drag to draw a line');
+  $('hint').textContent = problem || (turn.line ? '' : body ? 'Draw a line from a shape into blank space' : 'Draw a line here');
   $('submit').disabled = Boolean(problem) || !turn.line;
   const met = turn.line && call && answers(call, turn.line, state());
   $('call-state').textContent = !call ? '' : met ? 'Your line answers the call.' : turn.line ? 'Not answered yet. You can still play it.' : 'You choose whether to answer it.';

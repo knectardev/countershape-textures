@@ -8,7 +8,7 @@ A call-and-response drawing game in which the picture grows. You draw a line, gi
 
 A turn is one whole territory. Every choice in it changes the line you just drew, never the other player's.
 
-- **Draw a line and pick its pattern:** draw freehand, then pick how the line expands: swell, tendril, crag, fan, lattice or stair. A new line starts on the drawing and must reach open paper. A stair climbs over whatever is under it; the others grow around it.
+- **Draw a line and pick its pattern:** draw freehand, then pick how the line expands: swell, tendril, crag, fan, lattice or stair. A new line starts on the drawing and must reach blank space. A stair climbs over whatever is under it; the others grow around it.
 - **Pick its fill:** pick what expands inside it: contours, ribs, weave, cells, shatter, whorl or maze. Or draw a fill texture by hand (below).
 - **Color it by a rule:** neighbors never match, flip at every line, drift from the rim to the heart, or stay sparse. The first player picks the box of markers.
 - **Resting:** the pattern and the fill used in the turn just before yours rest, so you cannot answer in kind.
