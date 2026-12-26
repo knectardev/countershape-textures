@@ -1,0 +1,43 @@
+{
+  "v": 4,
+  "game": "yglroozgvp",
+  "mode": "auto",
+  "n": 6,
+  "prev": "03fc58b501c39a783734ac1dc814c67a78cc3003ea1e8ded99e4dc24ca24385b",
+  "author": {
+    "kind": "auto",
+    "name": "Auto",
+    "id": "auto"
+  },
+  "box": null,
+  "fill": {
+    "tissue": "weave",
+    "rule": "sparse",
+    "grain": 3,
+    "roll": 24
+  },
+  "line": {
+    "habit": "lattice",
+    "reach": 77,
+    "points": [
+      [428, 421],
+      [412, 392],
+      [401, 361],
+      [394, 329],
+      [393, 296],
+      [396, 263],
+      [404, 231],
+      [416, 201],
+      [433, 173],
+      [454, 148],
+      [479, 126],
+      [506, 108],
+      [536, 94]
+    ]
+  },
+  "texture": null,
+  "at": "2026-12-26T15:58:46.888Z",
+  "call": "origin",
+  "answered": true,
+  "hash": "11cdf323ef2c9502310e8ff1af7613d7b6d1772845bea2557e33e784dc0f10e1"
+}
