@@ -1,6 +1,6 @@
 {
-  "name": "Countershape",
-  "short_name": "Countershape",
+  "name": "Countershape textures (test)",
+  "short_name": "Textures",
   "description": "A call-and-response drawing game. You draw a line, it grows, and the next player fills it.",
   "id": "/",
   "start_url": "/",

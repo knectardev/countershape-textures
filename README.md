@@ -1,4 +1,6 @@
-# Countershape
+# Countershape textures (test)
+
+A test version of [Countershape](https://github.com/knectardev/countershape) where players can draw their own fill textures. It has its own repo, site and drawings. Nothing played here reaches the main game.
 
 A call-and-response drawing game in which the picture grows. You draw a line, give it a pattern, a fill and a color, and it swells into a territory. The next player answers with a territory that grows out of yours. Play against Auto or another person. Twelve turns finish a drawing.
 
