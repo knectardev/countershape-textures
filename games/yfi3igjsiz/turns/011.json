@@ -1,0 +1,46 @@
+{
+  "v": 4,
+  "game": "yfi3igjsiz",
+  "mode": "auto",
+  "n": 11,
+  "prev": "183dadd89c3e8278ad6fb8edb99be4eae283b728abbbaee63428e8b73e0d337a",
+  "author": {
+    "kind": "player",
+    "name": "chi",
+    "id": "215a01070e",
+    "key": "BOfUvGi_OnG1CDYwwxFdabGH6LoruzJV7rVGncFr3OV6APNl4ZbVyY-jfxr2dBslXiFaBm7D2N2YpF5kz2NWMRo"
+  },
+  "box": null,
+  "fill": {
+    "tissue": "shatter",
+    "rule": "drift",
+    "grain": 5,
+    "roll": 97
+  },
+  "line": {
+    "habit": "swell",
+    "reach": 79,
+    "points": [
+      [568, 940],
+      [579, 971],
+      [587, 1000],
+      [595, 985],
+      [617, 960],
+      [643, 941],
+      [674, 928],
+      [702, 911],
+      [732, 899],
+      [765, 895],
+      [791, 913],
+      [787, 943],
+      [776, 974],
+      [756, 999]
+    ]
+  },
+  "texture": null,
+  "at": "2026-12-26T22:46:33.699Z",
+  "sig": "1Bo3HMKr8QQQLWw80smmnajRrGAWTJ8FYvhrqdtSq5TdBQGZ2YjY_F06Eq4odpBMSeNV4eLd0k7DkOiQ-gpITQ",
+  "call": "edge",
+  "answered": true,
+  "hash": "698d8be04a44922fff0a2add9ba8080277b16fb728f6abc65d4d5cb6d87aab01"
+}
