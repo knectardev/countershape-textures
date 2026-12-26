@@ -1,0 +1,55 @@
+{
+  "v": 4,
+  "game": "k5pdekdiwl",
+  "mode": "auto",
+  "n": 5,
+  "prev": "89e1a3c6f6c8ab480c05147ded5aa7e5f129ef94e8215f6f9667792804a2e80f",
+  "author": {
+    "kind": "player",
+    "name": "Cc",
+    "id": "231d410b69",
+    "key": "BGPeBTyxFYU7qHUFNKBGVUXrb1sdVjzxQU14ITQnqKM-ErSM8BDQMdNGxABHGGJWsQ9Pu00Vm-Yy9xLMI650FN4"
+  },
+  "box": null,
+  "fill": {
+    "tissue": "whorl",
+    "rule": "neighbors",
+    "grain": 1,
+    "roll": 92
+  },
+  "line": {
+    "habit": "tendril",
+    "reach": 104,
+    "points": [
+      [310, 246],
+      [283, 267],
+      [255, 289],
+      [228, 310],
+      [203, 335],
+      [180, 362],
+      [153, 383],
+      [139, 413],
+      [132, 448],
+      [123, 481],
+      [115, 515],
+      [105, 549],
+      [98, 583],
+      [95, 618],
+      [95, 653],
+      [95, 688],
+      [101, 722],
+      [113, 755],
+      [132, 785],
+      [158, 808],
+      [190, 819],
+      [225, 819],
+      [260, 819]
+    ]
+  },
+  "texture": null,
+  "at": "2026-12-26T15:40:03.464Z",
+  "sig": "49O_sy-QODjvYD7rffF9sJdqQ14MrAEWLU1-6BNuUAQ2A-PyMQ4OnW3WeWJGGyqkk9wiHo82qzeYkBJ7t7A95Q",
+  "call": "origin",
+  "answered": false,
+  "hash": "8656ee97d9fb390c8412c9ae97e0c30eb326d5ad0200b35396657d82b4ec198c"
+}
