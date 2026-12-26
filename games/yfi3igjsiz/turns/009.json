@@ -1,0 +1,38 @@
+{
+  "v": 4,
+  "game": "yfi3igjsiz",
+  "mode": "auto",
+  "n": 9,
+  "prev": "a839aa0a9541d4361005aa5b9f44d0d8a77527a2ac3e76ce68b027522c9b7af3",
+  "author": {
+    "kind": "player",
+    "name": "chi",
+    "id": "215a01070e",
+    "key": "BOfUvGi_OnG1CDYwwxFdabGH6LoruzJV7rVGncFr3OV6APNl4ZbVyY-jfxr2dBslXiFaBm7D2N2YpF5kz2NWMRo"
+  },
+  "box": null,
+  "fill": {
+    "tissue": "contour",
+    "rule": "neighbors",
+    "grain": 5,
+    "roll": 52
+  },
+  "line": {
+    "habit": "swell",
+    "reach": 79,
+    "points": [
+      [680, 364],
+      [699, 390],
+      [721, 414],
+      [743, 438],
+      [765, 461],
+      [784, 487]
+    ]
+  },
+  "texture": null,
+  "at": "2026-12-26T22:46:14.198Z",
+  "sig": "_XEql803aV6ghlCW6wxzxwclaESQVJjI4-PIjvOMQJD4c5mreBCtmNJrcEKXvZjcatj1QvqeKhk13X2arx3_CQ",
+  "call": "hug",
+  "answered": false,
+  "hash": "2e60507894e89de639bd72fde9b8185025c76f16ee244050bfa07a333b3e6c11"
+}
