@@ -1,0 +1,47 @@
+{
+  "v": 4,
+  "game": "yfi3igjsiz",
+  "mode": "auto",
+  "n": 3,
+  "prev": "4cc696c8a2dd48eb1b60268c018b1dcb195271c774f753dffabe11d66fbbc3d1",
+  "author": {
+    "kind": "player",
+    "name": "chi",
+    "id": "215a01070e",
+    "key": "BOfUvGi_OnG1CDYwwxFdabGH6LoruzJV7rVGncFr3OV6APNl4ZbVyY-jfxr2dBslXiFaBm7D2N2YpF5kz2NWMRo"
+  },
+  "box": null,
+  "fill": {
+    "tissue": "cells",
+    "rule": "flip",
+    "grain": 2,
+    "roll": 79
+  },
+  "line": {
+    "habit": "tendril",
+    "reach": 98,
+    "points": [
+      [413, 188],
+      [433, 163],
+      [465, 169],
+      [497, 176],
+      [528, 185],
+      [560, 195],
+      [588, 211],
+      [609, 236],
+      [619, 267],
+      [630, 297],
+      [629, 328],
+      [606, 351],
+      [590, 379],
+      [572, 407],
+      [561, 437]
+    ]
+  },
+  "texture": null,
+  "at": "2026-12-26T22:42:09.778Z",
+  "sig": "0jprGEc68AZxF_AATTuJ-L5rdEHhyUDK4wCLmGuv2naNdJ2iED1CWBJQWpdh1KyksavvzWcoH6SjWogRuaRfvA",
+  "call": "bud",
+  "answered": false,
+  "hash": "a2c41690685ee4131ce4711260ae5cd71d75fba0f0ba3b4979c8f7ec652fbbd6"
+}
