@@ -1,0 +1,55 @@
+{
+  "v": 4,
+  "game": "yglroozgvp",
+  "mode": "auto",
+  "n": 5,
+  "prev": "4e80fdc874cc4abdd680f8ee0b1c466f962ae20f56344ec8a63ad8bed156b1ff",
+  "author": {
+    "kind": "player",
+    "name": "Niccolo",
+    "id": "01de01a969",
+    "key": "BBsp2isAQTJQHR_kITqn7WRYI-MeGj1GnJjc49xS8aObGXQ5GFIKl_EGiKVPMggGjjMUCqIh5KndPdLBSWr65E8"
+  },
+  "box": null,
+  "fill": {
+    "tissue": "cells",
+    "rule": "flip",
+    "grain": 5,
+    "roll": 0
+  },
+  "line": {
+    "habit": "tendril",
+    "reach": 69,
+    "points": [
+      [44, 623],
+      [43, 656],
+      [54, 697],
+      [54, 746],
+      [54, 795],
+      [57, 845],
+      [57, 894],
+      [56, 944],
+      [64, 992],
+      [108, 1000],
+      [157, 1000],
+      [207, 1000],
+      [256, 1000],
+      [306, 997],
+      [288, 956],
+      [265, 913],
+      [255, 868],
+      [265, 820],
+      [260, 775],
+      [221, 744],
+      [180, 717],
+      [132, 704],
+      [84, 698]
+    ]
+  },
+  "texture": null,
+  "at": "2026-12-26T15:58:46.888Z",
+  "sig": "qbjoIAK47frHvpyeQgd_wj6Xm2GJqwQYz8JatRhlXqpjzqx7fegnlG4fitwfdlHLRXb9S4j2MHDwnqpIglxGnA",
+  "call": "hug",
+  "answered": false,
+  "hash": "03fc58b501c39a783734ac1dc814c67a78cc3003ea1e8ded99e4dc24ca24385b"
+}
