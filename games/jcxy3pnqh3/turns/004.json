@@ -1,0 +1,43 @@
+{
+  "v": 4,
+  "game": "jcxy3pnqh3",
+  "mode": "auto",
+  "n": 4,
+  "prev": "db0ff8d5a81b5566f66e1d58e3b0b8a0927f3f00a055aa191b8b176649ccafbb",
+  "author": {
+    "kind": "auto",
+    "name": "Auto",
+    "id": "auto"
+  },
+  "box": null,
+  "fill": {
+    "tissue": "drawn1",
+    "rule": "sparse",
+    "grain": 4,
+    "roll": 30
+  },
+  "line": {
+    "habit": "lattice",
+    "reach": 125,
+    "points": [
+      [563, 336],
+      [530, 336],
+      [497, 333],
+      [464, 329],
+      [432, 323],
+      [399, 316],
+      [368, 306],
+      [337, 295],
+      [306, 283],
+      [277, 268],
+      [248, 253],
+      [220, 235],
+      [193, 216]
+    ]
+  },
+  "texture": null,
+  "at": "2026-12-26T08:58:20.052Z",
+  "call": "origin",
+  "answered": true,
+  "hash": "4608c0b1aa2ed25055e8f929b59ee1136405e86b268edaa61dcc15023f12fcb9"
+}
