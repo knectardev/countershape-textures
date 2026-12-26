@@ -1,0 +1,41 @@
+{
+  "v": 4,
+  "game": "yglroozgvp",
+  "mode": "auto",
+  "n": 4,
+  "prev": "499e2b7da47dd048cf1ea33664b5ac27a83f416bf14a55a9511dd49bcdcad229",
+  "author": {
+    "kind": "auto",
+    "name": "Auto",
+    "id": "auto"
+  },
+  "box": null,
+  "fill": {
+    "tissue": "whorl",
+    "rule": "drift",
+    "grain": 4,
+    "roll": 17
+  },
+  "line": {
+    "habit": "fan",
+    "reach": 86,
+    "points": [
+      [204, 525],
+      [188, 495],
+      [170, 466],
+      [152, 437],
+      [134, 409],
+      [114, 382],
+      [94, 354],
+      [73, 328],
+      [51, 302],
+      [29, 277],
+      [5, 252]
+    ]
+  },
+  "texture": null,
+  "at": "2026-12-26T15:58:01.201Z",
+  "call": "edge",
+  "answered": true,
+  "hash": "4e80fdc874cc4abdd680f8ee0b1c466f962ae20f56344ec8a63ad8bed156b1ff"
+}
