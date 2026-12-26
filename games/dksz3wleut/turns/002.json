@@ -1,0 +1,48 @@
+{
+  "v": 4,
+  "game": "dksz3wleut",
+  "mode": "duo",
+  "n": 2,
+  "prev": "2ebffc9be4037efdc446e10bb0974aa57f7e3325dbf3021ecd59bb72f6ead1f3",
+  "author": {
+    "kind": "player",
+    "name": "Cc",
+    "id": "231d410b69",
+    "key": "BGPeBTyxFYU7qHUFNKBGVUXrb1sdVjzxQU14ITQnqKM-ErSM8BDQMdNGxABHGGJWsQ9Pu00Vm-Yy9xLMI650FN4"
+  },
+  "box": null,
+  "fill": {
+    "tissue": "whorl",
+    "rule": "sparse",
+    "grain": 3,
+    "roll": 90
+  },
+  "line": {
+    "habit": "swell",
+    "reach": 95,
+    "points": [
+      [228, 262],
+      [202, 280],
+      [175, 297],
+      [149, 315],
+      [125, 334],
+      [124, 365],
+      [129, 396],
+      [143, 424],
+      [157, 452],
+      [167, 482],
+      [174, 513],
+      [178, 544],
+      [180, 576],
+      [180, 607],
+      [180, 639],
+      [180, 670]
+    ]
+  },
+  "texture": null,
+  "at": "2026-12-26T22:47:51.046Z",
+  "sig": "qGUM-ur28AX_o3fCnEAA0MxTF1llFg8AZrpb7Njc9ZrQDPln2ADQaLapIuCW8sVuyjWdUFh1mZiC3L8dDpqqEw",
+  "call": "empty",
+  "answered": true,
+  "hash": "243291a840cbdc8cc0470c110849f696ab7abe0e3a776e74fede7472a2260e62"
+}
