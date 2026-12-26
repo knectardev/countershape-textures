@@ -20,14 +20,14 @@ The four functions of the first edition live on in the fillings: ribs, weave and
 
 ## Textures drawn by hand
 
-"Draw your own texture" opens a small square to draw in, by finger, pen, mouse or arrow keys. A line stays a line, a loop that closes becomes a shape that takes color, and a tap makes a dot. The pen (fine, medium or bold) sets the thickness of lines and outlines, and the size of dots. The square repeats across the territory, and a preview shows it as a fill.
+"Draw your own texture" opens a small square to draw in, by finger, pen, mouse or arrow keys. A line stays a line, a loop that closes becomes a shape that takes color, and a tap makes a dot. The pen (fine, medium or bold) sets the thickness of lines and outlines, and the size of dots. The sketch is a seed, not a tile: it is planted at the heart of the territory and spreads from there, bent, turned and resized each time. The space left over ripples inward from every stroke and from the rim until the ripples meet. A preview shows it as a fill.
 
 - **Sharing:** playing a turn with your texture adds it to the fills of that drawing, for both players. It is named after the turn that drew it. Until then it waits in your browser.
 - **Copies:** an exact copy of a texture already in the drawing is refused. Pick it from the fills instead.
 - **Auto** never draws a texture, but it often borrows the players' ones.
-- **Shuffle** changes how the copies sit: in rows, like bricks, mirrored or turned. "Finer" changes their size, and the color rule colors shapes and dots.
+- **Shuffle** changes how the sketch spreads: a colony (one large, then smaller wherever there is room), sprouts (its loose ends grow smaller sketches), a sunflower, or an echo (few and large, the rest ripples). "Finer" changes the scale, and the color rule colors shapes, dots and ripples.
 
-The strokes are saved in the turn that first uses them, so they are signed and replayed with it. `lib/texture.js` holds the limits.
+The strokes are saved in the turn that first uses them, so they are signed and replayed with it. `lib/texture.js` holds the limits and `lib/seedling.js` grows them. The first drawn textures repeated as square tiles. They have no `grown` mark and still do, so older drawings keep their look.
 
 ## Who drew what
 

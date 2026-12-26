@@ -26,7 +26,7 @@ test('a drawn texture is shared by both players, can be used twice in a row, and
   assert.match(await play(ana, { texture: CROSS, ...fill('drawn2') }), /texture you drew/, 'a texture under another turn’s name');
   assert.equal(await play(ana, { texture: WAVE, ...fill('drawn1') }), '');
   assert.match(await play(bo, { texture: WAVE, ...fill('drawn2') }), /already in this drawing/);
-  assert.equal(await play(bo, { texture: CROSS, ...fill('drawn2') }), '', 'a second texture');
+  assert.equal(await play(bo, { texture: { grown: 1, ...CROSS }, ...fill('drawn2') }), '', 'a second texture, one that spreads');
   assert.equal(await play(ana, fill('cells')), '');
   assert.equal(await play(bo, fill('drawn1')), '', 'Bo uses what Ana drew');
   assert.equal(await play(ana, fill('drawn2')), '', 'Ana uses what Bo drew');
@@ -52,7 +52,7 @@ test('malformed and oversized textures are refused, and the largest one still fi
   const bad = [
     {}, { strokes: [] }, { strokes: 'x' }, { strokes: [null] }, one({ kind: 'constructor' }), one({ pen: 4 }), one({ pen: '1' }), one({ at: 'abcd' }), one({ at: [1, 2, 3] }), one({ at: [1, 2] }),
     one({ at: [1.5, 2, 3, 4] }), one({ at: [1, 2, 3, 900] }), one({ at: [-5, 2, 3, 4] }), one({ at: [1, 2, null, 4] }), one({ kind: 'shape' }), one({ kind: 'dot' }),
-    one({ at: Array(TEXTURE.points * 2 + 2).fill(9) }), { strokes: Array(TEXTURE.strokes + 1).fill({ kind: 'dot', pen: 1, at: [5, 5] }) }, { strokes: Array(11).fill({ kind: 'line', pen: 1, at: Array(TEXTURE.points * 2).fill(9) }) },
+    { ...WAVE, grown: 2 }, { ...WAVE, grown: 'yes' }, one({ at: Array(TEXTURE.points * 2 + 2).fill(9) }), { strokes: Array(TEXTURE.strokes + 1).fill({ kind: 'dot', pen: 1, at: [5, 5] }) }, { strokes: Array(11).fill({ kind: 'line', pen: 1, at: Array(TEXTURE.points * 2).fill(9) }) },
   ];
   for (const texture of bad) assert.equal((await send('uuuuuuuuuu', texture)).status, 422, JSON.stringify(texture).slice(0, 80));
   const { size, status, body } = await send('vvvvvvvvvv', HUGE);

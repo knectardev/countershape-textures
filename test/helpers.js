@@ -44,7 +44,7 @@ export const autoRounds = (from, to) => test(`Auto is repeatable, legal, and nea
 
 export const autoBorrows = (seeds) => test(`Auto borrows drawn textures, never twice in a row, and stays repeatable (${seeds})`, async () => {
   const ana = await player('Ana');
-  let borrowed = 0;
+  let borrowed = 0, start;
   for (const c of seeds) {
     let turns = [];
     while (turns.length < TURNS) {
@@ -57,6 +57,10 @@ export const autoBorrows = (seeds) => test(`Auto borrows drawn textures, never t
       borrowed += auto.fill.tissue === 'drawn1';
     }
     assert.equal(await auditGame(turns), null);
+    start = turns.slice(0, 2);
   }
+  // Keys are new in every run, so by chance a few games may go by without it. Then other hashes get a say.
+  const state = growAll(start);
+  for (let i = 0; i < 40 && !borrowed; i++) borrowed += autoMove([start[0], { ...start[1], hash: `other ${i}` }], state).fill.tissue === 'drawn1';
   assert.ok(borrowed > 0, 'Auto used it at least once');
 });

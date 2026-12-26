@@ -187,7 +187,7 @@ function buildFills() {
     return [key, { label: `Turn ${n}`, src: swatch(texture), title: by }];
   });
   const set = Object.fromEntries([...(game.texture ? [[mineId(), { label: 'Yours', src: swatch(game.texture), title: 'Your new texture' }]] : []), ...shared]);
-  tiles($('hand'), set, get, (key) => { game.fill.tissue = key; game.fill.roll = 0; }, $('fills')); // starts exactly as it was drawn
+  tiles($('hand'), set, get, (key) => { game.fill.tissue = key; game.fill.roll = 0; }, $('fills')); // starts with one large sketch at the heart
   const pencil = el('button', { type: 'button', className: Object.keys(set).length ? '' : 'wide' }, el('img', { src: '/pencil.svg', alt: '', width: 56, height: 56 }), el('span', { textContent: game.texture ? 'Edit yours' : Object.keys(set).length ? 'Draw one' : 'Draw your own texture' }));
   pencil.addEventListener('click', makeTexture);
   $('hand').prepend(pencil);
@@ -205,10 +205,10 @@ function makeTexture() {
   const box = game.turns[0]?.box ?? game.box, { slot } = whoseTurn().player, own = game.points && !$('submit').disabled ? game.grown?.t : null;
   openMaker({
     start: game.sketch, box: BOXES[box],
-    show: (strokes) => swatch(strokes.length ? { strokes } : null, { ...game.fill, roll: 0 }, box, own),
+    show: (strokes) => swatch(strokes.length ? { grown: 1, strokes } : null, { ...game.fill, roll: 0 }, box, own),
     keep: (strokes) => { game.sketch = strokes; },
     onUse: (strokes) => {
-      game.texture = { strokes };
+      game.texture = { grown: 1, strokes };
       drafts.set(slot, game.texture);
       Object.assign(game.fill, { tissue: mineId(), roll: 0 });
       buildFills();
@@ -226,8 +226,9 @@ function buildControls() {
   // Start from any fill, so a new line is alive at once.
   game.fill = { ...game.fill, tissue: any(Object.keys(TISSUES)), rule: any(Object.keys(RULES)), roll: Math.floor(Math.random() * 100) };
   const { slot } = whoseTurn().player;
-  game.texture = drafts.get(slot);
-  game.sketch = game.texture?.strokes ?? [];
+  const draft = drafts.get(slot);
+  game.texture = draft && { ...draft, grown: 1 };
+  game.sketch = draft?.strokes ?? [];
   buildFills();
   addShuffle();
   slider($('grain'), 'Finer', 'grain', LIMITS.grain, game.fill);
