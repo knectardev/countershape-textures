@@ -1,0 +1,45 @@
+{
+  "v": 4,
+  "game": "k5pdekdiwl",
+  "mode": "auto",
+  "n": 10,
+  "prev": "d783b04278e1c94c767eb0d722aeb7d301e8b593ea72b871c0e5c57ecb34d751",
+  "author": {
+    "kind": "auto",
+    "name": "Auto",
+    "id": "auto"
+  },
+  "box": null,
+  "fill": {
+    "tissue": "weave",
+    "rule": "sparse",
+    "grain": 2,
+    "roll": 50
+  },
+  "line": {
+    "habit": "fan",
+    "reach": 110,
+    "points": [
+      [446, 472],
+      [417, 456],
+      [389, 438],
+      [363, 419],
+      [338, 398],
+      [314, 375],
+      [292, 351],
+      [272, 325],
+      [253, 298],
+      [236, 270],
+      [221, 241],
+      [208, 211],
+      [197, 180],
+      [187, 149],
+      [180, 117]
+    ]
+  },
+  "texture": null,
+  "at": "2026-12-26T15:41:27.867Z",
+  "call": "far",
+  "answered": true,
+  "hash": "afe8d38ecc2160cb4a650081c74de31e1d85b8e941e6c15651b4a2662bd6b9c3"
+}
