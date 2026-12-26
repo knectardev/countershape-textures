@@ -1,0 +1,47 @@
+{
+  "v": 4,
+  "game": "yglroozgvp",
+  "mode": "auto",
+  "n": 10,
+  "prev": "1bac70d462198d088aa50d0d09ba8f915310286a15cef3beee75a3890a270d60",
+  "author": {
+    "kind": "auto",
+    "name": "Auto",
+    "id": "auto"
+  },
+  "box": null,
+  "fill": {
+    "tissue": "shatter",
+    "rule": "neighbors",
+    "grain": 4,
+    "roll": 11
+  },
+  "line": {
+    "habit": "crag",
+    "reach": 92,
+    "points": [
+      [752, 71],
+      [781, 88],
+      [808, 109],
+      [832, 133],
+      [852, 160],
+      [868, 190],
+      [880, 222],
+      [886, 255],
+      [889, 289],
+      [886, 323],
+      [879, 356],
+      [867, 387],
+      [851, 417],
+      [831, 444],
+      [807, 468],
+      [780, 489],
+      [750, 505]
+    ]
+  },
+  "texture": null,
+  "at": "2026-12-26T16:00:29.297Z",
+  "call": "far",
+  "answered": true,
+  "hash": "a2e6f29ed98fd3f7259099308fed7189f93d36cc4026231d337f3f762f1998dd"
+}
