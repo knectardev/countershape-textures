@@ -1,0 +1,55 @@
+{
+  "v": 4,
+  "game": "dksz3wleut",
+  "mode": "duo",
+  "n": 1,
+  "prev": "",
+  "author": {
+    "kind": "player",
+    "name": "chi",
+    "id": "215a01070e",
+    "key": "BOfUvGi_OnG1CDYwwxFdabGH6LoruzJV7rVGncFr3OV6APNl4ZbVyY-jfxr2dBslXiFaBm7D2N2YpF5kz2NWMRo"
+  },
+  "box": "poster",
+  "fill": {
+    "tissue": "maze",
+    "rule": "sparse",
+    "grain": 3,
+    "roll": 38
+  },
+  "line": {
+    "habit": "swell",
+    "reach": 95,
+    "points": [
+      [275, 234],
+      [360, 207],
+      [447, 183],
+      [534, 161],
+      [622, 148],
+      [711, 140],
+      [800, 140],
+      [792, 210],
+      [758, 293],
+      [744, 381],
+      [737, 470],
+      [712, 517],
+      [623, 515],
+      [533, 511],
+      [446, 493],
+      [408, 540],
+      [392, 628],
+      [378, 716],
+      [419, 761],
+      [507, 779],
+      [594, 799],
+      [683, 809],
+      [753, 823]
+    ]
+  },
+  "texture": null,
+  "at": "2026-12-26T22:47:03.223Z",
+  "sig": "0IL9SXYvvB31z9Y-rU581HawOMQOwuWoxCqae-ACGhj4ME2lklHTL320p7_7KfIXoQWqOdH3BxPJ5dR6FmnOPg",
+  "call": null,
+  "answered": true,
+  "hash": "2ebffc9be4037efdc446e10bb0974aa57f7e3325dbf3021ecd59bb72f6ead1f3"
+}
