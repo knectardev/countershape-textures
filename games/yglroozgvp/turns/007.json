@@ -1,0 +1,55 @@
+{
+  "v": 4,
+  "game": "yglroozgvp",
+  "mode": "auto",
+  "n": 7,
+  "prev": "11cdf323ef2c9502310e8ff1af7613d7b6d1772845bea2557e33e784dc0f10e1",
+  "author": {
+    "kind": "player",
+    "name": "Niccolo",
+    "id": "01de01a969",
+    "key": "BBsp2isAQTJQHR_kITqn7WRYI-MeGj1GnJjc49xS8aObGXQ5GFIKl_EGiKVPMggGjjMUCqIh5KndPdLBSWr65E8"
+  },
+  "box": null,
+  "fill": {
+    "tissue": "whorl",
+    "rule": "sparse",
+    "grain": 5,
+    "roll": 87
+  },
+  "line": {
+    "habit": "stair",
+    "reach": 69,
+    "points": [
+      [970, 291],
+      [958, 208],
+      [954, 123],
+      [944, 39],
+      [860, 31],
+      [775, 37],
+      [690, 51],
+      [604, 52],
+      [520, 38],
+      [437, 16],
+      [352, 16],
+      [266, 12],
+      [180, 12],
+      [94, 12],
+      [43, 57],
+      [24, 141],
+      [24, 227],
+      [101, 237],
+      [170, 219],
+      [215, 147],
+      [248, 88],
+      [163, 79],
+      [145, 146]
+    ]
+  },
+  "texture": null,
+  "at": "2026-12-26T15:59:22.026Z",
+  "sig": "JCjAOFGdA2DHHKGC8ErYYY6cByfJuJmOXoclbFZSqMMhwpQfqgWrDvlu2jW_ALUaGelP_-kVrY0_Moi9TcGOvA",
+  "call": "curl",
+  "answered": true,
+  "hash": "3780c325b51d41495124e5f8a07ff20844fc8e44663f2dec92bf63630a8534a6"
+}
