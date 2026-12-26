@@ -1,0 +1,48 @@
+{
+  "v": 4,
+  "game": "yfi3igjsiz",
+  "mode": "auto",
+  "n": 5,
+  "prev": "f509ab4aa61fdfa033afbdb17e4f03b1fbfc0a87c17f98cce3c417364e385571",
+  "author": {
+    "kind": "player",
+    "name": "chi",
+    "id": "215a01070e",
+    "key": "BOfUvGi_OnG1CDYwwxFdabGH6LoruzJV7rVGncFr3OV6APNl4ZbVyY-jfxr2dBslXiFaBm7D2N2YpF5kz2NWMRo"
+  },
+  "box": null,
+  "fill": {
+    "tissue": "maze",
+    "rule": "sparse",
+    "grain": 5,
+    "roll": 10
+  },
+  "line": {
+    "habit": "tendril",
+    "reach": 98,
+    "points": [
+      [712, 744],
+      [744, 743],
+      [777, 741],
+      [809, 740],
+      [841, 739],
+      [874, 738],
+      [906, 736],
+      [911, 760],
+      [906, 792],
+      [901, 824],
+      [896, 856],
+      [891, 888],
+      [891, 920],
+      [892, 953],
+      [892, 985],
+      [909, 1000]
+    ]
+  },
+  "texture": null,
+  "at": "2026-12-26T22:45:12.413Z",
+  "sig": "NdiHLpbCBGBzc4R_8kPLbcwBe6VoN7ZCrPutC6QP_jl6Dl73DlwtvfX1PKpb87iBR8wjJiUlpSgr0eVXnz0kZw",
+  "call": "origin",
+  "answered": false,
+  "hash": "3105290dbabadbc374e9b59875599e677417852f599fc2f30355cefbff5aa308"
+}
