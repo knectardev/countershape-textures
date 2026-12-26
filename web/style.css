@@ -80,6 +80,16 @@ fieldset { border: 0; padding: 0; margin-bottom: .9rem; min-width: 0; } legend {
 input[type=range] { width: 100%; height: 1.75rem; accent-color: var(--pen); }
 .choice { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: .4rem; }
 .choice button { min-height: 2.5rem; padding: .25rem; font-weight: 400; border-color: var(--rule); line-height: 1.15; }
+#hand:not(:empty) { margin-bottom: .35rem; } #hand .wide { grid-column: 1 / -1; grid-template-columns: 3rem auto; justify-content: center; align-items: center; gap: .6rem; min-height: 3.6rem; font-size: 1rem; font-weight: 600; border-color: var(--ink); } #hand .wide img { width: 3rem; }
+#hand-note { margin-bottom: .6rem; }
+#maker { margin: auto; padding: 1.2rem; width: min(100vw - 1rem, 62rem, 155dvh - 10rem); max-width: none; max-height: calc(100dvh - 1rem); border: 0; border-radius: 4px; background: var(--table); color: inherit; }
+#maker[open] { display: grid; grid-template: "pad head" auto "pad side" 1fr "pad end" auto / minmax(0, 1.55fr) minmax(0, 1fr); gap: 1rem 1.4rem; }
+#maker::backdrop { background: #17203a80; }
+.maker-head { grid-area: head; } .maker-head p { margin-top: .3rem; color: var(--soft); }
+#pad { grid-area: pad; display: block; width: 100%; aspect-ratio: 1; touch-action: none; user-select: none; -webkit-user-select: none; cursor: crosshair; background: var(--sheet); } #pad:focus:not(:focus-visible) { outline: none; }
+.maker-side { grid-area: side; display: grid; align-content: start; gap: .9rem; } .maker-tools { display: grid; gap: .4rem; align-content: start; }
+.maker-side figure { background: var(--sheet); max-width: 15rem; } .maker-side img { display: block; width: 100%; height: auto; aspect-ratio: 1; } .maker-side figcaption { min-height: 0; padding: .2rem .5rem; font-size: .85rem; color: var(--soft); }
+.maker-end { grid-area: end; display: grid; grid-template-columns: auto 1fr; gap: .5rem; }
 #submit { width: 100%; position: sticky; bottom: .6rem; box-shadow: 0 0 0 .3rem var(--table); }
 #wait { display: grid; gap: .7rem; } #wait .row { display: flex; flex-wrap: wrap; gap: .5rem; }
 .panel .error, .publish { margin-top: .8rem; } .publish { color: var(--soft); min-height: 3em; }
@@ -103,5 +113,8 @@ input[type=range] { width: 100%; height: 1.75rem; accent-color: var(--pen); }
   .call { min-height: 6rem; } .board { position: sticky; top: 0; z-index: 1; width: min(100%, 62dvh); justify-self: center; } #ledger { columns: 1; }
   .intro { grid-template-columns: minmax(0, 1fr); } .intro form { order: -1; }
   .thumbs { grid-template-columns: 1fr 1fr; gap: 1rem; }
+  #maker { padding: .8rem; } #maker[open] { grid-template: "head" auto "pad" auto "side" auto "end" auto / minmax(0, 1fr); gap: .7rem; }
+  #pad { width: min(100%, 52dvh); justify-self: center; } .maker-head p { font-size: .9rem; line-height: 1.3; }
+  .maker-side { grid-template-columns: 1fr 7.5rem; }
 }
 @media (prefers-reduced-motion: reduce) { #layers g[data-turn] { transition: none; } }

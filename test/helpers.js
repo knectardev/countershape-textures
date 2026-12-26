@@ -9,13 +9,14 @@ import { BOXES } from '../lib/color.js';
 import { SIZE } from '../lib/field.js';
 import { HABITS } from '../lib/habits.js';
 import { auditGame, createKeys, publicKey, sign } from '../lib/ledger.js';
-import { TURNS, VERSION, growAll } from '../lib/rules.js';
+import { TURNS, VERSION, growAll, resting } from '../lib/rules.js';
 import { takeTurn } from '../server/play.js';
 
 process.env.LOCAL_STORE = await mkdtemp(join(tmpdir(), 'countershape-'));
 
 export const LINE = { habit: 'swell', reach: 100, points: [[380, 480], [450, 520], [540, 500], [610, 440]] };
 export const FILL = { tissue: 'cells', rule: 'neighbors', grain: 3, roll: 5 };
+export const WAVE = { strokes: [{ kind: 'line', pen: 2, at: [0, 100, 60, 60, 140, 140, 200, 100] }, { kind: 'shape', pen: 1, at: [40, 30, 80, 30, 80, 70, 40, 70] }, { kind: 'dot', pen: 3, at: [150, 50] }] };
 export const player = async (name) => { const keys = await createKeys(); return { name, keys, key: await publicKey(keys) }; };
 export async function move(who, game, mode, turns, change = {}) {
   const n = turns.length + 1;
@@ -39,4 +40,23 @@ export const autoRounds = (from, to) => test(`Auto is repeatable, legal, and nea
     answered += met;
   }
   assert.ok(answered >= (to - from) * 0.75, `${answered} of ${to - from}`);
+});
+
+export const autoBorrows = (seeds) => test(`Auto borrows drawn textures, never while they rest, and stays repeatable (${seeds})`, async () => {
+  const ana = await player('Ana');
+  let borrowed = 0;
+  for (const c of seeds) {
+    let turns = [];
+    while (turns.length < TURNS) {
+      const { status, body } = await takeTurn(await move(ana, c.repeat(10), 'auto', turns, turns.length ? {} : { texture: WAVE, fill: { ...FILL, tissue: 'drawn1' } }));
+      assert.equal(status, 200, body.error);
+      turns = body.turns;
+      const auto = turns.at(-1);
+      assert.equal(auto.texture, null);
+      assert.notEqual(auto.fill.tissue, resting(turns.slice(0, -1)).tissue);
+      borrowed += auto.fill.tissue === 'drawn1';
+    }
+    assert.equal(await auditGame(turns), null);
+  }
+  assert.ok(borrowed > 0, 'Auto used it at least once');
 });
