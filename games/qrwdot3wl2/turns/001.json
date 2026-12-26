@@ -1,0 +1,55 @@
+{
+  "v": 4,
+  "game": "qrwdot3wl2",
+  "mode": "auto",
+  "n": 1,
+  "prev": "",
+  "author": {
+    "kind": "player",
+    "name": "Cc",
+    "id": "231d410b69",
+    "key": "BGPeBTyxFYU7qHUFNKBGVUXrb1sdVjzxQU14ITQnqKM-ErSM8BDQMdNGxABHGGJWsQ9Pu00Vm-Yy9xLMI650FN4"
+  },
+  "box": "poster",
+  "fill": {
+    "tissue": "maze",
+    "rule": "neighbors",
+    "grain": 3,
+    "roll": 79
+  },
+  "line": {
+    "habit": "tendril",
+    "reach": 78,
+    "points": [
+      [504, 761],
+      [527, 779],
+      [556, 791],
+      [587, 795],
+      [618, 793],
+      [644, 777],
+      [662, 752],
+      [672, 722],
+      [674, 691],
+      [673, 660],
+      [668, 629],
+      [668, 598],
+      [668, 566],
+      [669, 535],
+      [677, 505],
+      [686, 475],
+      [696, 445],
+      [707, 416],
+      [720, 388],
+      [741, 365],
+      [769, 351],
+      [799, 343],
+      [830, 339]
+    ]
+  },
+  "texture": null,
+  "at": "2026-12-26T15:45:53.394Z",
+  "sig": "ZG2yywdBVpUcwftFsP0hsjOR9cj7WZNdOoKN9wD9jjCzPgGwpY4CcWZLnGafpBjlK9BnKz-Jx0IBvf_07Uz8HA",
+  "call": null,
+  "answered": true,
+  "hash": "91458a93b1c4d3dd2a7386b155dbf98b137c3744b0ed69d788889b9201dc013e"
+}
