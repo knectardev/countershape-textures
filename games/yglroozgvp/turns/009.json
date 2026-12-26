@@ -1,0 +1,40 @@
+{
+  "v": 4,
+  "game": "yglroozgvp",
+  "mode": "auto",
+  "n": 9,
+  "prev": "ffb9fcb5258cb8a1ad5ffb659ab36c7717099ce2cfe71b476acff0644261fdd5",
+  "author": {
+    "kind": "player",
+    "name": "Niccolo",
+    "id": "01de01a969",
+    "key": "BBsp2isAQTJQHR_kITqn7WRYI-MeGj1GnJjc49xS8aObGXQ5GFIKl_EGiKVPMggGjjMUCqIh5KndPdLBSWr65E8"
+  },
+  "box": null,
+  "fill": {
+    "tissue": "whorl",
+    "rule": "flip",
+    "grain": 5,
+    "roll": 61
+  },
+  "line": {
+    "habit": "tendril",
+    "reach": 69,
+    "points": [
+      [120, 830],
+      [138, 851],
+      [120, 878],
+      [113, 909],
+      [140, 917],
+      [165, 899],
+      [178, 870],
+      [184, 838]
+    ]
+  },
+  "texture": null,
+  "at": "2026-12-26T16:00:29.297Z",
+  "sig": "ij5NYZ3fejBKMCewaN-xS1fGH9Q4Qngm98Y4vLhMkjvZIw6Fk3xdS2KlywWlhqbCKXMRjwz9IFqwwLzjr4hE1g",
+  "call": "edge",
+  "answered": false,
+  "hash": "1bac70d462198d088aa50d0d09ba8f915310286a15cef3beee75a3890a270d60"
+}
