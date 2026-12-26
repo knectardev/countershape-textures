@@ -1,0 +1,55 @@
+{
+  "v": 4,
+  "game": "k5pdekdiwl",
+  "mode": "auto",
+  "n": 3,
+  "prev": "79f4205a42781677ba0936badaba5bf8c6de05e4d2b325ea1780715f1cef8225",
+  "author": {
+    "kind": "player",
+    "name": "Cc",
+    "id": "231d410b69",
+    "key": "BGPeBTyxFYU7qHUFNKBGVUXrb1sdVjzxQU14ITQnqKM-ErSM8BDQMdNGxABHGGJWsQ9Pu00Vm-Yy9xLMI650FN4"
+  },
+  "box": null,
+  "fill": {
+    "tissue": "contour",
+    "rule": "sparse",
+    "grain": 5,
+    "roll": 51
+  },
+  "line": {
+    "habit": "crag",
+    "reach": 82,
+    "points": [
+      [837, 308],
+      [852, 349],
+      [869, 390],
+      [877, 434],
+      [877, 479],
+      [876, 524],
+      [864, 567],
+      [845, 607],
+      [822, 645],
+      [791, 677],
+      [759, 708],
+      [726, 739],
+      [694, 770],
+      [659, 797],
+      [621, 820],
+      [580, 839],
+      [539, 857],
+      [496, 869],
+      [452, 873],
+      [407, 873],
+      [372, 850],
+      [353, 809],
+      [347, 765]
+    ]
+  },
+  "texture": null,
+  "at": "2026-12-26T15:38:56.216Z",
+  "sig": "AKqHcuR6ylyvzqalZsyc9xbHUJwDaGT1kr1n8eqjzVRYIAXjpJcb-SNER9Yg76btmupY05rMQk0wKFrpe0oC6g",
+  "call": "curl",
+  "answered": true,
+  "hash": "b7b3e4961d166b89e6f882d747bc7a0d3df6f9b9979ebc169436cb11e641d6ac"
+}
