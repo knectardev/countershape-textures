@@ -1,0 +1,55 @@
+{
+  "v": 4,
+  "game": "k5pdekdiwl",
+  "mode": "auto",
+  "n": 9,
+  "prev": "e8ce73f1d796f09496699294ba2e61d4ab4678a5a14729457cdb1f25adad259d",
+  "author": {
+    "kind": "player",
+    "name": "Cc",
+    "id": "231d410b69",
+    "key": "BGPeBTyxFYU7qHUFNKBGVUXrb1sdVjzxQU14ITQnqKM-ErSM8BDQMdNGxABHGGJWsQ9Pu00Vm-Yy9xLMI650FN4"
+  },
+  "box": null,
+  "fill": {
+    "tissue": "cells",
+    "rule": "flip",
+    "grain": 1,
+    "roll": 31
+  },
+  "line": {
+    "habit": "tendril",
+    "reach": 130,
+    "points": [
+      [199, 100],
+      [217, 52],
+      [168, 49],
+      [117, 44],
+      [74, 61],
+      [46, 104],
+      [29, 151],
+      [19, 202],
+      [15, 252],
+      [12, 303],
+      [9, 354],
+      [4, 405],
+      [0, 456],
+      [0, 507],
+      [0, 558],
+      [4, 609],
+      [5, 660],
+      [5, 711],
+      [5, 762],
+      [5, 813],
+      [7, 864],
+      [15, 914],
+      [30, 962]
+    ]
+  },
+  "texture": null,
+  "at": "2026-12-26T15:41:27.867Z",
+  "sig": "-1_VRO5Cp0-iM4ba78BOs32RwoShfTxNMFqypubSGMzEkCAy6Edavk0lt6NfswKsG2s4ygllx59xuZLHRLdZEQ",
+  "call": "bud",
+  "answered": false,
+  "hash": "d783b04278e1c94c767eb0d722aeb7d301e8b593ea72b871c0e5c57ecb34d751"
+}
