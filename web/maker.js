@@ -26,7 +26,7 @@ function draw() {
   let html = `<rect x="-50" y="-50" width="300" height="300" fill="${look.paper}"/>`;
   all.forEach((s, i) => {
     const d = strokePath(s), skin = s.kind === 'line' ? 'none' : look.colors[i % look.colors.length];
-    for (const [x, y] of AROUND) html += `<path d="${d}" transform="translate(${x} ${y})" fill="${skin}" stroke-width="${s.kind === 'line' ? PENS[s.pen - 1] : 3}"/>`;
+    for (const [x, y] of AROUND) html += `<path d="${d}" transform="translate(${x} ${y})" fill="${skin}" stroke-width="${s.kind === 'dot' ? 3 : PENS[s.pen - 1]}"/>`;
   });
   html += `<path d="M-50-50H250V250H-50ZM0 0V200H200V0Z" fill="${look.paper}" fill-opacity=".62" stroke="none"/><rect width="200" height="200" fill="none" stroke="#17203a" stroke-width="1" stroke-dasharray="4 4"/>`;
   if (live && live.length > 3) html += `<circle cx="${live[0][0]}" cy="${live[0][1]}" r="${CLOSE / 2}" fill="${closes(live) ? 'var(--blue)' : 'none'}" fill-opacity=".25" stroke="var(--blue)" stroke-width="1.5"/>`;

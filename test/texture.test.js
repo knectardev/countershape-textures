@@ -74,6 +74,15 @@ test('every drawn fill draws clean paths in every color rule, layout and size, a
   }
 });
 
+test('every pen shows in every kind of stroke, at every size', () => {
+  const grown = growTurn({ body: null }, LINE, 1, 'seed'), at = { line: [20, 20, 180, 180], shape: [40, 40, 160, 40, 160, 160, 40, 160], dot: [100, 100] };
+  for (const kind of Object.keys(at)) for (let grain = 1; grain <= 5; grain++) {
+    const looks = [1, 2, 3].map((pen) => renderTerritory({ ...grown }, { box: Object.keys(BOXES)[0], fill: { tissue: 'drawn1', rule: Object.keys(RULES)[0], grain, roll: 0 }, texture: { strokes: [{ kind, pen, at: at[kind] }] }, opener: { n: 1 }, filler: { n: 1 } }));
+    const sizes = looks.map((svg) => Number((kind === 'dot' ? /<path id="[^"]*s0" d="M[^a]*a([\d.]+)/ : /stroke-width="([\d.]+)"><use/).exec(svg)[1]));
+    assert.ok(sizes[1] > sizes[0] * 1.5 && sizes[2] > sizes[1] * 1.5, `${kind} at size ${grain}: ${sizes}`);
+  }
+});
+
 test('an unfinished edition 3 drawing goes on under its own rules, without textures', async () => {
   const start = Object.values(await readGamesFolder('.')).find((g) => g[0].v === 3 && g[0].mode === 'duo').slice(0, 1), g = start[0].game, ana = await player('Ana');
   await cp(`games/${g}/turns/001.json`, `${process.env.LOCAL_STORE}/games/${g}/turns/001.json`);

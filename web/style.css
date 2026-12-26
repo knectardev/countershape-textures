@@ -80,6 +80,7 @@ fieldset { border: 0; padding: 0; margin-bottom: .9rem; min-width: 0; } legend {
 input[type=range] { width: 100%; height: 1.75rem; accent-color: var(--pen); }
 .choice { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: .4rem; }
 .choice button { min-height: 2.5rem; padding: .25rem; font-weight: 400; border-color: var(--rule); line-height: 1.15; }
+#maker-pens button { display: grid; grid-template-rows: 7px auto; place-items: center; align-content: center; gap: .2rem; min-height: 2.75rem; } #maker-pens button::before { content: ''; width: 1.8rem; height: 2px; border-radius: 9px; background: currentColor; } #maker-pens button:nth-child(2)::before { height: 4px; } #maker-pens button:nth-child(3)::before { height: 7px; }
 #hand:not(:empty) { margin-bottom: .35rem; } #hand .wide { grid-column: 1 / -1; grid-template-columns: 3rem auto; justify-content: center; align-items: center; gap: .6rem; min-height: 3.6rem; font-size: 1rem; font-weight: 600; border-color: var(--ink); } #hand .wide img { width: 3rem; }
 #hand-note { margin-bottom: .6rem; }
 /* The pad has a real width and height: Safari gives an SVG sized by aspect-ratio a row that is too short, and the buttons land on top of it. */

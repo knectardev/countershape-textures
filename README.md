@@ -20,7 +20,7 @@ The four functions of the first edition live on in the fillings: ribs, weave and
 
 ## Textures drawn by hand
 
-"Draw your own texture" opens a small square to draw in, by finger, pen, mouse or arrow keys. A line stays a line, a loop that closes becomes a shape that takes color, and a tap makes a dot. The square repeats across the territory, and a preview shows it as a fill.
+"Draw your own texture" opens a small square to draw in, by finger, pen, mouse or arrow keys. A line stays a line, a loop that closes becomes a shape that takes color, and a tap makes a dot. The pen (fine, medium or bold) sets the thickness of lines and outlines, and the size of dots. The square repeats across the territory, and a preview shows it as a fill.
 
 - **Sharing:** playing a turn with your texture adds it to the fills of that drawing, for both players. It is named after the turn that drew it. Until then it waits in your browser.
 - **Resting:** a drawn texture rests for one turn after it was used, like any fill. A new one never rests. An exact copy of one already in the drawing is refused.
