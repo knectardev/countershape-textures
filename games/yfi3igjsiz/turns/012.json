@@ -1,0 +1,38 @@
+{
+  "v": 4,
+  "game": "yfi3igjsiz",
+  "mode": "auto",
+  "n": 12,
+  "prev": "698d8be04a44922fff0a2add9ba8080277b16fb728f6abc65d4d5cb6d87aab01",
+  "author": {
+    "kind": "auto",
+    "name": "Auto",
+    "id": "auto"
+  },
+  "box": null,
+  "fill": {
+    "tissue": "ribs",
+    "rule": "flip",
+    "grain": 4,
+    "roll": 88
+  },
+  "line": {
+    "habit": "lattice",
+    "reach": 125,
+    "points": [
+      [220, 848],
+      [187, 847],
+      [153, 846],
+      [119, 845],
+      [85, 844],
+      [52, 844],
+      [18, 843],
+      [0, 842]
+    ]
+  },
+  "texture": null,
+  "at": "2026-12-26T22:46:33.699Z",
+  "call": "straight",
+  "answered": true,
+  "hash": "d16721a2bf7e3add29987563b17385cee3e5a2c531cb95b2b550a38fdc7ab78f"
+}
