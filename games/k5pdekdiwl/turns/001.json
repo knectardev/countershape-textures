@@ -1,0 +1,55 @@
+{
+  "v": 4,
+  "game": "k5pdekdiwl",
+  "mode": "auto",
+  "n": 1,
+  "prev": "",
+  "author": {
+    "kind": "player",
+    "name": "Cc",
+    "id": "231d410b69",
+    "key": "BGPeBTyxFYU7qHUFNKBGVUXrb1sdVjzxQU14ITQnqKM-ErSM8BDQMdNGxABHGGJWsQ9Pu00Vm-Yy9xLMI650FN4"
+  },
+  "box": "candy",
+  "fill": {
+    "tissue": "maze",
+    "rule": "drift",
+    "grain": 3,
+    "roll": 80
+  },
+  "line": {
+    "habit": "crag",
+    "reach": 56,
+    "points": [
+      [549, 346],
+      [508, 334],
+      [464, 334],
+      [421, 335],
+      [378, 341],
+      [335, 349],
+      [308, 362],
+      [308, 405],
+      [309, 449],
+      [313, 492],
+      [318, 535],
+      [333, 561],
+      [376, 561],
+      [420, 561],
+      [463, 562],
+      [487, 586],
+      [487, 629],
+      [491, 673],
+      [502, 715],
+      [465, 719],
+      [421, 719],
+      [378, 719],
+      [334, 719]
+    ]
+  },
+  "texture": null,
+  "at": "2026-12-26T15:38:13.246Z",
+  "sig": "_ayG3hEmAIl9HOoevUhJS_6PVBH-crZwPpf8dvqatC9OkeGIjZygI9aNJpRQ4H9f7HKGMF73SP1w5QHrO41MFQ",
+  "call": null,
+  "answered": true,
+  "hash": "5a3513aabcc79b98cfa7dc76bf58934b0338b59c67dc1650837684323d409a23"
+}
