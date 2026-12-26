@@ -3,7 +3,7 @@ import { renderDrawing } from './lib/drawing.js';
 import { SIZE, clamp, curve, dist, length, loops, resample, sample } from './lib/field.js';
 import { HABITS } from './lib/habits.js';
 import { checkChain, createKeys, publicKey, sign } from './lib/ledger.js';
-import { CALLS, LIMITS, PLAYABLE, TURNS, VERSION, answers, callFor, callText, checkLine, cleanName, describe, growAll, growTurn, resting, seatOf } from './lib/rules.js';
+import { CALLS, LIMITS, PLAYABLE, TURNS, VERSION, answers, callFor, callText, checkLine, cleanName, describe, growAll, growTurn, seatOf } from './lib/rules.js';
 import { renderTerritory, sheet } from './lib/render.js';
 import { textureId, textureTurn, texturesIn } from './lib/texture.js';
 import { TISSUES } from './lib/tissue.js';
@@ -148,11 +148,9 @@ const pressOnly = (box, button) => box.querySelectorAll('[aria-pressed]').forEac
 const line = () => (game.points ? { habit: game.habit, reach: game.reach, points: game.points } : null);
 const any = (list) => list[Math.floor(Math.random() * list.length)];
 
-function tiles(box, set, rests, get, choose, group = box) {
+function tiles(box, set, get, choose, group = box) {
   box.replaceChildren(...Object.entries(set).map(([key, { label, src, title = '' }]) => {
-    const off = key === rests;
-    const button = pressable([el('img', { src: src ?? `/icons/${key}.svg`, alt: '', width: 56, height: 56 }), el('span', { textContent: label })], key === get(), () => { choose(key); pressOnly(group, button); redraw(); }, { disabled: off, title: off ? 'The turn before used this, so it rests now.' : title });
-    if (off) button.append(el('small', { textContent: 'rests' }));
+    const button = pressable([el('img', { src: src ?? `/icons/${key}.svg`, alt: '', width: 56, height: 56 }), el('span', { textContent: label })], key === get(), () => { choose(key); pressOnly(group, button); redraw(); }, { title });
     return button;
   }));
 }
@@ -180,8 +178,8 @@ function swatch(texture, { grain, rule, roll } = { grain: 3, rule: 'neighbors', 
 }
 
 function buildFills() {
-  const rests = resting(game.turns), get = () => game.fill.tissue, open = edition() > 3;
-  tiles($('tissues'), TISSUES, rests.tissue, get, (key) => { game.fill.tissue = key; }, $('fills'));
+  const get = () => game.fill.tissue, open = edition() > 3;
+  tiles($('tissues'), TISSUES, get, (key) => { game.fill.tissue = key; }, $('fills'));
   $('hand').hidden = $('hand-note').hidden = !open;
   if (!open) return;
   const shared = Object.entries(texturesIn(game.turns)).map(([key, texture]) => {
@@ -189,7 +187,7 @@ function buildFills() {
     return [key, { label: `Turn ${n}`, src: swatch(texture), title: by }];
   });
   const set = Object.fromEntries([...(game.texture ? [[mineId(), { label: 'Yours', src: swatch(game.texture), title: 'Your new texture' }]] : []), ...shared]);
-  tiles($('hand'), set, rests.tissue, get, (key) => { game.fill.tissue = key; game.fill.roll = 0; }, $('fills')); // starts exactly as it was drawn
+  tiles($('hand'), set, get, (key) => { game.fill.tissue = key; game.fill.roll = 0; }, $('fills')); // starts exactly as it was drawn
   const pencil = el('button', { type: 'button', className: Object.keys(set).length ? '' : 'wide' }, el('img', { src: '/pencil.svg', alt: '', width: 56, height: 56 }), el('span', { textContent: game.texture ? 'Edit yours' : Object.keys(set).length ? 'Draw one' : 'Draw your own texture' }));
   pencil.addEventListener('click', makeTexture);
   $('hand').prepend(pencil);
@@ -222,13 +220,11 @@ function makeTexture() {
 
 // Everything here changes the line being drawn now, in the order it matters: pattern, fill, color.
 function buildControls() {
-  const rests = resting(game.turns);
-  if (game.habit === rests.habit) game.habit = any(Object.keys(HABITS).filter((h) => h !== rests.habit));
-  tiles($('habits'), HABITS, rests.habit, () => game.habit, (key) => { game.habit = key; });
+  tiles($('habits'), HABITS, () => game.habit, (key) => { game.habit = key; });
   slider($('reach'), 'Wider', 'reach', LIMITS.reach, game);
 
-  // Start from a fill that is allowed, so a new line is alive at once.
-  game.fill = { ...game.fill, tissue: any(Object.keys(TISSUES).filter((t) => t !== rests.tissue)), rule: any(Object.keys(RULES)), roll: Math.floor(Math.random() * 100) };
+  // Start from any fill, so a new line is alive at once.
+  game.fill = { ...game.fill, tissue: any(Object.keys(TISSUES)), rule: any(Object.keys(RULES)), roll: Math.floor(Math.random() * 100) };
   const { slot } = whoseTurn().player;
   game.texture = drafts.get(slot);
   game.sketch = game.texture?.strokes ?? [];

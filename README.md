@@ -11,7 +11,7 @@ A turn is one whole territory. Every choice in it changes the line you just drew
 - **Draw a line and pick its pattern:** draw freehand, then pick how the line expands: swell, tendril, crag, fan, lattice or stair. A new line starts on the drawing and must reach blank space. A stair climbs over whatever is under it; the others grow around it.
 - **Pick its fill:** pick what expands inside it: contours, ribs, weave, cells, shatter, whorl or maze. Or draw a fill texture by hand (below).
 - **Color it by a rule:** neighbors never match, flip at every line, drift from the rim to the heart, or stay sparse. The first player picks the box of markers.
-- **Resting:** the pattern and the fill used in the turn just before yours rest, so you cannot answer in kind.
+- **Repeating:** you can use any pattern and fill, including the ones from the turn just before yours. Auto never repeats those, to keep its answers varied.
 - **The call:** an instruction taken from the last turn, such as "Keep it short. Make a bud." You may ignore it. The record shows who answered.
 
 Twelve turns make twelve territories.
@@ -23,7 +23,7 @@ The four functions of the first edition live on in the fillings: ribs, weave and
 "Draw your own texture" opens a small square to draw in, by finger, pen, mouse or arrow keys. A line stays a line, a loop that closes becomes a shape that takes color, and a tap makes a dot. The pen (fine, medium or bold) sets the thickness of lines and outlines, and the size of dots. The square repeats across the territory, and a preview shows it as a fill.
 
 - **Sharing:** playing a turn with your texture adds it to the fills of that drawing, for both players. It is named after the turn that drew it. Until then it waits in your browser.
-- **Resting:** a drawn texture rests for one turn after it was used, like any fill. A new one never rests. An exact copy of one already in the drawing is refused.
+- **Copies:** an exact copy of a texture already in the drawing is refused. Pick it from the fills instead.
 - **Auto** never draws a texture, but it often borrows the players' ones.
 - **Shuffle** changes how the copies sit: in rows, like bricks, mirrored or turned. "Finer" changes their size, and the color rule colors shapes and dots.
 

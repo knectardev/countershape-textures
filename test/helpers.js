@@ -42,7 +42,7 @@ export const autoRounds = (from, to) => test(`Auto is repeatable, legal, and nea
   assert.ok(answered >= (to - from) * 0.75, `${answered} of ${to - from}`);
 });
 
-export const autoBorrows = (seeds) => test(`Auto borrows drawn textures, never while they rest, and stays repeatable (${seeds})`, async () => {
+export const autoBorrows = (seeds) => test(`Auto borrows drawn textures, never twice in a row, and stays repeatable (${seeds})`, async () => {
   const ana = await player('Ana');
   let borrowed = 0;
   for (const c of seeds) {

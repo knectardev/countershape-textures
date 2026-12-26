@@ -15,7 +15,7 @@ const with_ = (tissue) => ({ ...FILL, tissue });
 // As large as the pad allows, with the longest numbers.
 const HUGE = { strokes: Array.from({ length: TEXTURE.strokes }, (_, i) => ({ kind: 'shape', pen: 1 + (i % 3), at: [100 + (i % 50), 100, ...Array.from({ length: 22 }, (_, k) => -100 - ((i * 7 + k * 13) % 190))] })) };
 
-test('a drawn texture is shared by both players, rests after use, and cannot be passed off twice', async () => {
+test('a drawn texture is shared by both players, can be used twice in a row, and cannot be passed off twice', async () => {
   const [ana, bo] = await Promise.all(['Ana', 'Bo'].map(player)), g = 'tttttttttt';
   let turns = [];
   const play = async (who, change) => { const { status, body } = await takeTurn(await move(who, g, 'duo', turns, change)); if (status === 200) turns = body.turns; return body.error ?? ''; };
@@ -25,12 +25,13 @@ test('a drawn texture is shared by both players, rests after use, and cannot be 
   assert.match(await play(ana, { ...fill('drawn1') }), /Pick a fill/, 'a texture nobody drew');
   assert.match(await play(ana, { texture: CROSS, ...fill('drawn2') }), /texture you drew/, 'a texture under another turn’s name');
   assert.equal(await play(ana, { texture: WAVE, ...fill('drawn1') }), '');
-  assert.match(await play(bo, fill('drawn1')), /fill rests/);
   assert.match(await play(bo, { texture: WAVE, ...fill('drawn2') }), /already in this drawing/);
-  assert.equal(await play(bo, { texture: CROSS, ...fill('drawn2') }), '', 'a new texture never rests');
+  assert.equal(await play(bo, { texture: CROSS, ...fill('drawn2') }), '', 'a second texture');
   assert.equal(await play(ana, fill('cells')), '');
   assert.equal(await play(bo, fill('drawn1')), '', 'Bo uses what Ana drew');
   assert.equal(await play(ana, fill('drawn2')), '', 'Ana uses what Bo drew');
+
+  assert.equal(await play(bo, fill('drawn2')), '', 'Bo uses it again right away');
 
   assert.deepEqual(Object.keys(texturesIn(turns)), ['drawn1', 'drawn2']);
   assert.deepEqual([await auditGame(turns), await checkChain(turns)], [null, null]);
