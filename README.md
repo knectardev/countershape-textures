@@ -2,7 +2,7 @@
 
 A test version of [Countershape](https://github.com/knectardev/countershape) where players can draw their own fill textures. It has its own repo, site and drawings. Nothing played here reaches the main game.
 
-A call-and-response drawing game in which the picture grows. You draw a line, give it a pattern, a fill and a color, and it swells into a territory. The next player answers with a territory that grows out of yours. Play against Auto or another person. Twelve turns finish a drawing.
+A call-and-response drawing game in which the picture grows. You draw a line, give it a pattern, a fill and a color, and it swells into a territory. The next player answers with a territory that grows out of yours. Play against Auto or another person. Twelve turns finish a drawing, or a player can finish it sooner.
 
 ## Rules
 
@@ -16,7 +16,7 @@ A turn is one whole territory. Every choice in it changes the line you just drew
 
 - **A crowded page:** no line is turned away. A line that runs mostly over the drawing, or has too little room to grow from it, starts a new layer on top. When no blank patch is left that is large enough to aim at, every line does, and it can start anywhere. Later lines grow from that layer, whose edge is marked, until it fills the page too. So there is always a move left.
 
-Twelve turns make twelve territories.
+Twelve turns make twelve territories. "Finish drawing" ends it sooner. Either player who has drawn can use it, also while waiting for the other. That is a signed record of its own, and nothing can be added after it.
 
 The four functions of the first edition live on in the fillings: ribs, weave and cells repeat, a whorl rotates, contours loop, and the color rule colors.
 

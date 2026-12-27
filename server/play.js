@@ -1,6 +1,6 @@
 import { autoTurn, playerTurn } from '../lib/ledger.js';
 import { renderDrawing } from '../lib/drawing.js';
-import { GAME_ID, PLAYABLE, RuleError, TURNS, VERSION, describe, growAll } from '../lib/rules.js';
+import { GAME_ID, PLAYABLE, RuleError, TURNS, VERSION, describe, finished, growAll } from '../lib/rules.js';
 import { ConflictError, githubStore } from './github.js';
 import { localStore } from './local.js';
 
@@ -26,8 +26,8 @@ export function commitFor(turns, state) {
   return {
     author: { name: author.name, email: `${author.id}@players.countershape.invalid` },
     message: [
-      `Turn ${n} by ${author.name}: ${describe(turn)}`, '',
-      `Game: ${game}`, `Turn: ${n} of ${TURNS}`, `Turn-Author: ${author.name}`, `Player-Id: ${author.id}`, `Turn-Hash: ${turn.hash}`, '',
+      turn.end ? `Finished by ${author.name} after ${n - 1} ${n === 2 ? 'turn' : 'turns'}` : `Turn ${n} by ${author.name}: ${describe(turn)}`, '',
+      `Game: ${game}`, turn.end ? 'Turn: finished' : `Turn: ${n} of ${TURNS}`, `Turn-Author: ${author.name}`, `Player-Id: ${author.id}`, `Turn-Hash: ${turn.hash}`, '',
     ].join('\n'),
     files: {
       [`games/${game}/turns/${String(n).padStart(3, '0')}.json`]: file(turn),
@@ -50,7 +50,7 @@ const planTurn = (input) => async (games) => {
   state = growAll(mine, state);
   const commits = [commitFor(mine, state)];
   let turns = mine;
-  if (input.mode === 'auto' && mine.length < TURNS) {
+  if (input.mode === 'auto' && !finished(mine)) {
     turns = [...mine, await autoTurn(mine, at, state)];
     commits.push(commitFor(turns, growAll(turns, state)));
   }
